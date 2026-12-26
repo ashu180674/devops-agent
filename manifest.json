@@ -1,0 +1,7 @@
+{
+ "manifest_version":3,"name":"DevOps Job Desk","version":"0.1.0",
+ "action":{"default_title":"Open job desk"},
+ "background":{"service_worker":"open.js"},
+ "host_permissions":["https://boards-api.greenhouse.io/*","https://gmail.googleapis.com/*"],
+ "permissions":["identity"]
+}

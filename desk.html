@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><title>DevOps Job Desk</title>
+<style>
+body{margin:40px auto;max-width:900px;background:#f3f6f7;color:#163340;font:16px/1.5 system-ui}section,article{background:white;border:1px solid #dae2e4;padding:22px;border-radius:14px;margin:14px 0}input,textarea,button{font:inherit;padding:8px;border:1px solid #abc;border-radius:6px;margin:4px 0}textarea{width:96%}button{background:#006858;color:white;cursor:pointer;padding:9px 15px}button:disabled{background:#788}a{color:#006858}h2{margin:0}label{display:block}#status{white-space:pre-wrap;color:#903b15}summary{cursor:pointer;font-weight:bold}
+</style>
+<h1>DevOps Job Desk</h1>
+<section>
+<label>Full name <input id="person" placeholder="Your name"></label>
+<label>Greenhouse board IDs <input id="boards" value="cloudflare,gitlab,datadog,grafanalabs" size=38></label>
+<label>Location contains any of <input id="places" placeholder="India, Bengaluru" size=36></label>
+<label>Verified experience · one complete sentence per line, prefixed by comma-separated skills and a vertical bar
+<textarea rows=4 id="facts" placeholder="Terraform,AWS | I ..."></textarea></label>
+<button id="scan">Save and scan boards</button> <button id="demo">Try fictional example</button>
+</section>
+<section><details><summary>Add a posting manually</summary>
+<input id="company" placeholder="Company"> <input id="role" placeholder="Job title"> <input id="url" placeholder="https://posting URL">
+<textarea id="description" placeholder="Paste job description"></textarea><button id="add">Add to review</button></details>
+<label>Résumé PDF for this session <input type=file id="cv" accept=".pdf"></label>
+Only enter addresses explicitly listed for email applications. Check eligibility and required subject lines before sending. Gmail setup is in README.
+</section>
+<div id="status" role=status></div><main></main><details><summary>Application history</summary><pre id="historyLog"></pre></details>
+<script src="match.js"></script><script src="desk.js"></script>
